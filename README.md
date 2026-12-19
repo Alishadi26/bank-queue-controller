@@ -3,6 +3,8 @@
 A three-digit queue number display (000–999) for banks, hospitals and other waiting areas, built and simulated in **NI Multisim**.
 Course project for **CCS2102 – Digital Logic Design**, Arab Academy for Science, Technology & Maritime Transport (AAST).
 
+📄 **Full documentation: [docs/REPORT.md](docs/REPORT.md)**
+
 - **Next (key N):** shows the next customer number (+1)
 - **Reset (key R):** clears the display to 000
 
@@ -29,8 +31,8 @@ Push buttons use **10 kΩ pull-down** resistors so the inputs never float.
 
 | Path | Description |
 |---|---|
+| `docs/` | Full project report ([REPORT.md](docs/REPORT.md)) |
 | `vhdl/` | VHDL model: counter, decoder, top level and testbench |
-| `docs/` | Full project report (PDF) |
 | `images/` | Flowchart and schematic screenshots |
 
 ## Running the VHDL
